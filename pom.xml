@@ -14,7 +14,7 @@
         <test.groups>smoke</test.groups>
         <rest-assured.version>7.0.1</rest-assured.version>
         <testng.version>7.12.0</testng.version>
-        <allure.version>2.33.0</allure.version>
+        <allure.version>3.2.0</allure.version>
     </properties>
 
     <dependencies>
