@@ -13,7 +13,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <test.groups>smoke</test.groups>
         <rest-assured.version>7.0.1</rest-assured.version>
-        <testng.version>7.12.0</testng.version>
+        <testng.version>7.13.0</testng.version>
         <allure.version>2.33.0</allure.version>
     </properties>
 
